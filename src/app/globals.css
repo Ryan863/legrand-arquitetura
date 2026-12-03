@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --stone-bg: #f7f6f2;
+  --linen-bg: #efece6;
+  --graphite-bg: #141413;
+  --charcoal-bg: #1c1c1a;
+  --bronze: #a67b5b;
+  --bronze-light: #c49b7a;
+  --bronze-dark: #855e42;
+}
+
+@theme inline {
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --color-stone-bg: var(--stone-bg);
+  --color-linen-bg: var(--linen-bg);
+  --color-graphite-bg: var(--graphite-bg);
+  --color-charcoal-bg: var(--charcoal-bg);
+  --color-bronze: var(--bronze);
+  --color-bronze-light: var(--bronze-light);
+  --color-bronze-dark: var(--bronze-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--stone-bg);
+  color: var(--graphite-bg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--bronze);
+  outline-offset: 2px;
+}
+
+.editorial-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
